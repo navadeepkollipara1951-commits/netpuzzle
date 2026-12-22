@@ -1,0 +1,7 @@
+# This project uses only Python 3 standard library modules:
+# - tkinter (GUI)
+# - random (puzzle generation & shuffling)
+# - collections (deque for BFS)
+# - copy (deepcopy for solution state)
+#
+# No external PyPI packages are required.
